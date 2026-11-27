@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AETHER Analytics — decisions, in realtime</title>
+  <meta name="description" content="AETHER Analytics — the realtime data workspace for modern teams." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div id="root"></div>
+
+  <!-- Import modal (reused by the Datasets view) -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card glass">
+      <h3>Import dataset</h3>
+      <p class="muted">Upload an <code>.xlsx</code> workbook. A <code>__settings__</code> sheet can carry your saved column mapping &amp; render options.</p>
+      <input type="file" id="fileInput" accept=".xlsx" />
+      <div class="modal-actions">
+        <button class="btn ghost" id="cancelImport">Cancel</button>
+        <button class="btn primary" id="doImport">Upload &amp; preview</button>
+      </div>
+      <p id="importMsg" class="msg"></p>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

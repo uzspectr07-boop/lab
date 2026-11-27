@@ -1,0 +1,7 @@
+node_modules/
+**/node_modules/
+*.xlsx
+pins.txt
+*.tgz
+*.log
+.DS_Store

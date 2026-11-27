@@ -1,0 +1,13 @@
+<section class="preview">
+  <h3>Import preview — <%= rows.length %> rows</h3>
+  <table class="preview-table">
+    <% rows.forEach(function (r) { %>
+      <tr>
+        <% (r || []).forEach(function (c) { %>
+          <td><%= c %></td>
+        <% }); %>
+      </tr>
+    <% }); %>
+  </table>
+  <p class="muted">Confirm the mapping, then commit this dataset to your workspace.</p>
+</section>

@@ -1,0 +1,6 @@
+exploit/
+WALKTHROUGH.md
+flags/root.txt.bak
+**/node_modules
+*.tgz
+*.xlsx

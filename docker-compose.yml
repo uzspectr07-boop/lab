@@ -1,0 +1,8 @@
+services:
+  aether:
+    build: .
+    container_name: aether-lab
+    ports:
+      - "8080:3000"   # web app
+      - "2222:22"     # ssh (stage 2 lateral)
+    restart: unless-stopped

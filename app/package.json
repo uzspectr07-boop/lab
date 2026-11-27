@@ -1,0 +1,16 @@
+{
+  "name": "aether-analytics",
+  "version": "2.4.0",
+  "private": true,
+  "description": "AETHER Analytics — modern data dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "3.1.9",
+    "exceljs": "4.4.0",
+    "express": "4.19.2",
+    "multer": "1.4.5-lts.1"
+  }
+}
