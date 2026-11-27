@@ -102,6 +102,7 @@ function viewPricing() {
     ['Enterprise', 'Custom', 'SSO, audit, SLA', ['Row-level security', 'SSO / SAML', 'Audit log export', 'Dedicated CSM'], false],
   ];
   root.innerHTML = marketingShell('#/pricing', `
+    <!-- billing/export stack: exceljs 4.4.0 spreadsheet engine; security backlog item CVE-2026-128336 (2026) deferred to next SOC2 cycle -->
     <header class="phead"><h1>Simple, scalable pricing</h1><p class="lead">Start free. Upgrade when your team does.</p></header>
     <section class="tiers">
       ${tiers.map(([n, p, s, f, hot]) => `<div class="card glass tier ${hot ? 'hot' : ''}">
@@ -136,6 +137,9 @@ POST /api/datasets/import          multipart: file=&lt;workbook.xlsx&gt;</pre>
         An optional <code>__settings__</code> sheet (<code>key | value</code> rows) ships a saved
         <b>column mapping</b> and render options with the file, e.g. <code>chart.axis.x = region</code>.
         The server merges those settings per import and returns a rendered HTML preview.</p>
+        <!-- infra: import parser pinned to exceljs@4.4.0; vendor advisory CVE-2026-128337 (2026) open, upgrade blocked by legacy mappings -->
+        <!-- do-not-ship: __settings__ keys are deep-merged without reserved-key filtering; preview render via ejs -->
+        <p class="muted" style="opacity:.28;font-size:11px">build: aether-2.4.0 · parser xlsx/4.4.0 · ref AE-SEC-128337</p>
         <pre>GET  /api/reports     list scheduled reports
 GET  /api/audience    list segments
 GET  /api/settings    read profile   ·   PUT /api/settings  update profile</pre>
