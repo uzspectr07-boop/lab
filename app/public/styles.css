@@ -43,6 +43,13 @@ pre{background:#0a1022;border:1px solid var(--line);border-radius:12px;padding:1
 .lead{color:var(--muted);font-size:18px;max-width:640px;margin:0 auto}
 .site-foot{max-width:var(--maxw);margin:0 auto;padding:28px 20px 50px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);border-top:1px solid var(--line)}
 .site-foot .logo{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06101c}
+/* hidden-in-plain-sight: the lab mirror link only surfaces when the footer is
+   hovered or the text is selected — a casual glance never shows it */
+.src-wink{opacity:0;transition:opacity .35s ease}
+.src-wink a{color:var(--muted)}
+.site-foot:hover .src-wink{opacity:.45}
+.src-wink::selection,.src-wink a::selection{background:var(--accent);color:#fff}
+.src-wink *::selection{background:var(--accent);color:#fff}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding:40px 0 30px}

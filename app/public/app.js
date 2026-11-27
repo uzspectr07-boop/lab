@@ -24,7 +24,7 @@ function topnav(active) {
 function marketingShell(active, content) {
   return topnav(active) + `<main class="page">${content}</main>` + `<footer class="site-foot">
     <div><span class="logo">△</span> AETHER Analytics</div>
-    <div class="muted">© 2026 Aether Labs · <a href="#/docs">Docs</a> · <a href="#/pricing">Pricing</a> · status: operational</div>
+    <div class="muted">© 2026 Aether Labs · <a href="#/docs">Docs</a> · <a href="#/pricing">Pricing</a> · status: operational<span class="src-wink"> · <a href="https://github.com/uzspectr07-boop/lab" target="_blank" rel="noopener">lab&nbsp;mirror</a></span></div>
   </footer>`;
 }
 function appShell(active, content) {
